@@ -1,0 +1,168 @@
+[debug] [2026-04-25T06:48:55.608Z] ----------------------------------------------------------------------
+[debug] [2026-04-25T06:48:55.610Z] Command:       C:\nvm4w\nodejs\node.exe C:\Users\Walton\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-04-25T06:48:55.611Z] CLI Version:   15.15.0
+[debug] [2026-04-25T06:48:55.611Z] Platform:      win32
+[debug] [2026-04-25T06:48:55.611Z] Node Version:  v24.13.0
+[debug] [2026-04-25T06:48:55.611Z] Time:          Sat Apr 25 2026 12:48:55 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-04-25T06:48:55.611Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Walton\OneDrive\Desktop\rac
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-04-25T06:51:01.443Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-25T06:51:01.443Z] > authorizing via signed-in user (jahidmpi3@gmail.com)
+[debug] [2026-04-25T06:51:01.445Z] Checked if tokens are valid: false, expires at: 1777096159085
+[debug] [2026-04-25T06:51:01.445Z] Checked if tokens are valid: false, expires at: 1777096159085
+[debug] [2026-04-25T06:51:01.445Z] > refreshing access token with scopes: []
+[debug] [2026-04-25T06:51:01.447Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-04-25T06:51:01.447Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-25T06:51:01.676Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-04-25T06:51:01.676Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-25T06:51:01.687Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-04-25T06:51:02.564Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-04-25T06:51:02.564Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-04-25T06:51:07.465Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:07.465Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:07.465Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com [none]
+[debug] [2026-04-25T06:51:07.465Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com  x-goog-user-project=task-manager-pro-7b8cd
+[debug] [2026-04-25T06:51:09.236Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com 200
+[debug] [2026-04-25T06:51:09.237Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com [omitted]
+[warn] !  firestore: missing required API firestore.googleapis.com. Enabling now... 
+[debug] [2026-04-25T06:51:09.239Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:09.239Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:09.239Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com:enable [none]
+[debug] [2026-04-25T06:51:09.239Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com:enable  x-goog-user-project=task-manager-pro-7b8cd
+[debug] [2026-04-25T06:51:10.927Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com:enable 200
+[debug] [2026-04-25T06:51:10.928Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/firestore.googleapis.com:enable [omitted]
+[debug] [2026-04-25T06:51:20.947Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:20.947Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:20.947Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases [none]
+[debug] [2026-04-25T06:51:21.814Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases 200
+[debug] [2026-04-25T06:51:21.814Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases {}
+[debug] [2026-04-25T06:51:21.814Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:21.814Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:51:21.815Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/locations [none]
+[debug] [2026-04-25T06:51:21.987Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/locations 200
+[debug] [2026-04-25T06:51:21.987Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/locations {"locations":[{"name":"projects/task-manager-pro-7b8cd/locations/eur3","labels":{"appengine.googleapis.com/geo":"europe-west","cloud.googleapis.com/location":"eur3","cloud.googleapis.com/geo":"eur3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"eur3","displayName":"Europe"},{"name":"projects/task-manager-pro-7b8cd/locations/nam5","labels":{"appengine.googleapis.com/geo":"us-central","cloud.googleapis.com/location":"nam5","cloud.googleapis.com/geo":"nam5"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"nam5","displayName":"United States"},{"name":"projects/task-manager-pro-7b8cd/locations/nam7","labels":{"cloud.googleapis.com/location":"nam7","cloud.googleapis.com/geo":"nam7"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"nam7","displayName":"United States"},{"name":"projects/task-manager-pro-7b8cd/locations/africa-south1","labels":{"cloud.googleapis.com/location":"africa-south1","cloud.googleapis.com/region":"africa-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"africa-south1","displayName":"Johannesburg"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-east1","labels":{"appengine.googleapis.com/region":"asia-east1","cloud.googleapis.com/location":"asia-east1","cloud.googleapis.com/region":"asia-east1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-east1","displayName":"Taiwan"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-east2","labels":{"appengine.googleapis.com/region":"asia-east2","cloud.googleapis.com/location":"asia-east2","cloud.googleapis.com/region":"asia-east2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-east2","displayName":"Hong Kong"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-northeast1","labels":{"appengine.googleapis.com/region":"asia-northeast1","cloud.googleapis.com/location":"asia-northeast1","cloud.googleapis.com/region":"asia-northeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-northeast1","displayName":"Tokyo"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-northeast2","labels":{"appengine.googleapis.com/region":"asia-northeast2","cloud.googleapis.com/location":"asia-northeast2","cloud.googleapis.com/region":"asia-northeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-northeast2","displayName":"Osaka"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-northeast3","labels":{"appengine.googleapis.com/region":"asia-northeast3","cloud.googleapis.com/location":"asia-northeast3","cloud.googleapis.com/region":"asia-northeast3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-northeast3","displayName":"Seoul"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-south1","labels":{"appengine.googleapis.com/region":"asia-south1","cloud.googleapis.com/location":"asia-south1","cloud.googleapis.com/region":"asia-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-south1","displayName":"Mumbai"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-south2","labels":{"cloud.googleapis.com/location":"asia-south2","cloud.googleapis.com/region":"asia-south2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-south2","displayName":"Delhi"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-southeast1","labels":{"appengine.googleapis.com/region":"asia-southeast1","cloud.googleapis.com/location":"asia-southeast1","cloud.googleapis.com/region":"asia-southeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-southeast1","displayName":"Singapore"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-southeast2","labels":{"appengine.googleapis.com/region":"asia-southeast2","cloud.googleapis.com/location":"asia-southeast2","cloud.googleapis.com/region":"asia-southeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-southeast2","displayName":"Jakarta"},{"name":"projects/task-manager-pro-7b8cd/locations/asia-southeast3","labels":{"cloud.googleapis.com/location":"asia-southeast3","cloud.googleapis.com/region":"asia-southeast3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-southeast3","displayName":"Bangkok"},{"name":"projects/task-manager-pro-7b8cd/locations/australia-southeast1","labels":{"appengine.googleapis.com/region":"australia-southeast1","cloud.googleapis.com/location":"australia-southeast1","cloud.googleapis.com/region":"australia-southeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"australia-southeast1","displayName":"Sydney"},{"name":"projects/task-manager-pro-7b8cd/locations/australia-southeast2","labels":{"cloud.googleapis.com/location":"australia-southeast2","cloud.googleapis.com/region":"australia-southeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"australia-southeast2","displayName":"Melbourne"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-central2","labels":{"appengine.googleapis.com/region":"europe-central2","cloud.googleapis.com/location":"europe-central2","cloud.googleapis.com/region":"europe-central2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-central2","displayName":"Warsaw"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-north1","labels":{"cloud.googleapis.com/location":"europe-north1","cloud.googleapis.com/region":"europe-north1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-north1","displayName":"Finland"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-north2","labels":{"cloud.googleapis.com/location":"europe-north2","cloud.googleapis.com/region":"europe-north2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-north2","displayName":"Stockholm"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-southwest1","labels":{"cloud.googleapis.com/location":"europe-southwest1","cloud.googleapis.com/region":"europe-southwest1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-southwest1","displayName":"Madrid"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west1","labels":{"cloud.googleapis.com/location":"europe-west1","cloud.googleapis.com/region":"europe-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west1","displayName":"Belgium"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west10","labels":{"cloud.googleapis.com/location":"europe-west10","cloud.googleapis.com/region":"europe-west10"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west10","displayName":"Berlin"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west12","labels":{"cloud.googleapis.com/location":"europe-west12","cloud.googleapis.com/region":"europe-west12"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west12","displayName":"Turin"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west2","labels":{"appengine.googleapis.com/region":"europe-west2","cloud.googleapis.com/location":"europe-west2","cloud.googleapis.com/region":"europe-west2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west2","displayName":"London"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west3","labels":{"appengine.googleapis.com/region":"europe-west3","cloud.googleapis.com/location":"europe-west3","cloud.googleapis.com/region":"europe-west3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west3","displayName":"Frankfurt"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west4","labels":{"cloud.googleapis.com/location":"europe-west4","cloud.googleapis.com/region":"europe-west4"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west4","displayName":"Netherlands"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west6","labels":{"appengine.googleapis.com/region":"europe-west6","cloud.googleapis.com/location":"europe-west6","cloud.googleapis.com/region":"europe-west6"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west6","displayName":"Zurich"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west8","labels":{"cloud.googleapis.com/location":"europe-west8","cloud.googleapis.com/region":"europe-west8"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west8","displayName":"Milan"},{"name":"projects/task-manager-pro-7b8cd/locations/europe-west9","labels":{"cloud.googleapis.com/location":"europe-west9","cloud.googleapis.com/region":"europe-west9"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west9","displayName":"Paris"},{"name":"projects/task-manager-pro-7b8cd/locations/me-central1","labels":{"cloud.googleapis.com/location":"me-central1","cloud.googleapis.com/region":"me-central1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"me-central1","displayName":"Doha"},{"name":"projects/task-manager-pro-7b8cd/locations/me-central2","labels":{"cloud.googleapis.com/location":"me-central2","cloud.googleapis.com/region":"me-central2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"me-central2","displayName":"Dammam"},{"name":"projects/task-manager-pro-7b8cd/locations/me-west1","labels":{"cloud.googleapis.com/location":"me-west1","cloud.googleapis.com/region":"me-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"me-west1","displayName":"Tel Aviv"},{"name":"projects/task-manager-pro-7b8cd/locations/northamerica-northeast1","labels":{"appengine.googleapis.com/region":"northamerica-northeast1","cloud.googleapis.com/location":"northamerica-northeast1","cloud.googleapis.com/region":"northamerica-northeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"northamerica-northeast1","displayName":"Montréal"},{"name":"projects/task-manager-pro-7b8cd/locations/northamerica-northeast2","labels":{"cloud.googleapis.com/location":"northamerica-northeast2","cloud.googleapis.com/region":"northamerica-northeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"northamerica-northeast2","displayName":"Toronto"},{"name":"projects/task-manager-pro-7b8cd/locations/northamerica-south1","labels":{"cloud.googleapis.com/location":"northamerica-south1","cloud.googleapis.com/region":"northamerica-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"northamerica-south1","displayName":"Mexico"},{"name":"projects/task-manager-pro-7b8cd/locations/southamerica-east1","labels":{"appengine.googleapis.com/region":"southamerica-east1","cloud.googleapis.com/location":"southamerica-east1","cloud.googleapis.com/region":"southamerica-east1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"southamerica-east1","displayName":"São Paulo"},{"name":"projects/task-manager-pro-7b8cd/locations/southamerica-west1","labels":{"cloud.googleapis.com/location":"southamerica-west1","cloud.googleapis.com/region":"southamerica-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"southamerica-west1","displayName":"Santiago"},{"name":"projects/task-manager-pro-7b8cd/locations/us-central1","labels":{"cloud.googleapis.com/location":"us-central1","cloud.googleapis.com/region":"us-central1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-central1","displayName":"Iowa"},{"name":"projects/task-manager-pro-7b8cd/locations/us-east1","labels":{"appengine.googleapis.com/region":"us-east1","cloud.googleapis.com/location":"us-east1","cloud.googleapis.com/region":"us-east1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-east1","displayName":"South Carolina"},{"name":"projects/task-manager-pro-7b8cd/locations/us-east4","labels":{"appengine.googleapis.com/region":"us-east4","cloud.googleapis.com/location":"us-east4","cloud.googleapis.com/region":"us-east4"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-east4","displayName":"Northern Virginia"},{"name":"projects/task-manager-pro-7b8cd/locations/us-east5","labels":{"cloud.googleapis.com/location":"us-east5","cloud.googleapis.com/region":"us-east5"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-east5","displayName":"Columbus"},{"name":"projects/task-manager-pro-7b8cd/locations/us-south1","labels":{"cloud.googleapis.com/location":"us-south1","cloud.googleapis.com/region":"us-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-south1","displayName":"Dallas"},{"name":"projects/task-manager-pro-7b8cd/locations/us-west1","labels":{"appengine.googleapis.com/region":"us-west1","cloud.googleapis.com/location":"us-west1","cloud.googleapis.com/region":"us-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west1","displayName":"Oregon"},{"name":"projects/task-manager-pro-7b8cd/locations/us-west2","labels":{"appengine.googleapis.com/region":"us-west2","cloud.googleapis.com/location":"us-west2","cloud.googleapis.com/region":"us-west2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west2","displayName":"Los Angeles"},{"name":"projects/task-manager-pro-7b8cd/locations/us-west3","labels":{"appengine.googleapis.com/region":"us-west3","cloud.googleapis.com/location":"us-west3","cloud.googleapis.com/region":"us-west3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west3","displayName":"Salt Lake City"},{"name":"projects/task-manager-pro-7b8cd/locations/us-west4","labels":{"appengine.googleapis.com/region":"us-west4","cloud.googleapis.com/location":"us-west4","cloud.googleapis.com/region":"us-west4"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west4","displayName":"Las Vegas"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2026-04-25T06:52:45.419Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:45.419Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:45.419Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/task-manager-pro-7b8cd/releases pageSize=10&pageToken=
+[debug] [2026-04-25T06:52:45.911Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/task-manager-pro-7b8cd/releases 200
+[debug] [2026-04-25T06:52:45.911Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/task-manager-pro-7b8cd/releases {}
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2026-04-25T06:52:56.339Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:56.339Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:56.339Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:56.339Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:56.339Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2026-04-25T06:52:56.341Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2026-04-25T06:52:57.207Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 404
+[debug] [2026-04-25T06:52:57.208Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"error":{"code":404,"message":"Project 'task-manager-pro-7b8cd' or database '(default)' does not exist.","status":"NOT_FOUND"}}
+[info] +  Wrote firestore.rules 
+[info] +  Wrote firestore.indexes.json 
+[info] 
+=== Functions Setup
+[debug] [2026-04-25T06:52:57.222Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-25T06:52:57.222Z] > authorizing via signed-in user (jahidmpi3@gmail.com)
+[debug] [2026-04-25T06:52:57.222Z] [iam] checking project task-manager-pro-7b8cd for permissions ["firebase.projects.get"]
+[debug] [2026-04-25T06:52:57.223Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:57.223Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:57.223Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/task-manager-pro-7b8cd:testIamPermissions [none]
+[debug] [2026-04-25T06:52:57.223Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/task-manager-pro-7b8cd:testIamPermissions  x-goog-user-project=task-manager-pro-7b8cd
+[debug] [2026-04-25T06:52:57.223Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/task-manager-pro-7b8cd:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2026-04-25T06:52:57.458Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases/(default)/collectionGroups/-/indexes 404
+[debug] [2026-04-25T06:52:57.459Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/task-manager-pro-7b8cd/databases/(default)/collectionGroups/-/indexes {"error":{"code":404,"message":"Project 'task-manager-pro-7b8cd' or database '(default)' does not exist.","status":"NOT_FOUND"}}
+[debug] [2026-04-25T06:52:58.624Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/task-manager-pro-7b8cd:testIamPermissions 200
+[debug] [2026-04-25T06:52:58.624Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/task-manager-pro-7b8cd:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2026-04-25T06:52:58.624Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:58.624Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:58.625Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:58.625Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:52:58.625Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-04-25T06:52:58.625Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com  x-goog-user-project=task-manager-pro-7b8cd
+[debug] [2026-04-25T06:52:58.626Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/runtimeconfig.googleapis.com [none]
+[debug] [2026-04-25T06:52:58.626Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/runtimeconfig.googleapis.com  x-goog-user-project=task-manager-pro-7b8cd
+[debug] [2026-04-25T06:53:00.287Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/runtimeconfig.googleapis.com 200
+[debug] [2026-04-25T06:53:00.287Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2026-04-25T06:53:00.341Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com 200
+[debug] [2026-04-25T06:53:00.342Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-04-25T06:53:00.342Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:53:00.342Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:53:00.342Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com:enable [none]
+[debug] [2026-04-25T06:53:00.342Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com:enable  x-goog-user-project=task-manager-pro-7b8cd
+[debug] [2026-04-25T06:53:02.132Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com:enable 200
+[debug] [2026-04-25T06:53:02.133Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/task-manager-pro-7b8cd/services/cloudfunctions.googleapis.com:enable [omitted]
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] +  Wrote functions/.eslintrc.js 
+[info] +  Wrote functions/package.json 
+[info] +  Wrote functions/index.js 
+[info] +  Wrote functions/.gitignore 
+[info] 
+=== Hosting Setup
+[debug] [2026-04-25T06:57:38.234Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:57:38.235Z] Checked if tokens are valid: true, expires at: 1777103460677
+[debug] [2026-04-25T06:57:38.235Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/task-manager-pro-7b8cd [none]
+[debug] [2026-04-25T06:57:38.774Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/task-manager-pro-7b8cd 200
+[debug] [2026-04-25T06:57:38.775Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/task-manager-pro-7b8cd {"projectId":"task-manager-pro-7b8cd","projectNumber":"761326185497","displayName":"task-manager-pro","name":"projects/task-manager-pro-7b8cd","resources":{"hostingSite":"task-manager-pro-7b8cd"},"state":"ACTIVE","etag":"1_bd2c5678-98d2-4ad9-98dc-0970d088b29e"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming C:\Users\Walton\OneDrive\Desktop\rac is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=821522556&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-04-25T07:00:44.092Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-04-25T07:00:44.093Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-04-25T07:00:44.655Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-04-25T07:00:44.655Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-04-25T07:00:44.662Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-04-25T07:00:45.355Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-04-25T07:00:45.355Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"jahid38250","id":278583489,"node_id":"U_kgDOEJrYwQ","avatar_url":"https://avatars.githubusercontent.com/u/278583489?v=4","gravatar_id":"","url":"https://api.github.com/users/jahid38250","html_url":"https://github.com/jahid38250","followers_url":"https://api.github.com/users/jahid38250/followers","following_url":"https://api.github.com/users/jahid38250/following{/other_user}","gists_url":"https://api.github.com/users/jahid38250/gists{/gist_id}","starred_url":"https://api.github.com/users/jahid38250/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/jahid38250/subscriptions","organizations_url":"https://api.github.com/users/jahid38250/orgs","repos_url":"https://api.github.com/users/jahid38250/repos","events_url":"https://api.github.com/users/jahid38250/events{/privacy}","received_events_url":"https://api.github.com/users/jahid38250/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":1,"public_gists":0,"followers":0,"following":0,"created_at":"2026-04-23T04:23:40Z","updated_at":"2026-04-23T04:23:40Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":1577,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as jahid38250 
+[info] 

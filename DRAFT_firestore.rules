@@ -1,0 +1,81 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 0. Default Deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- GLOBAL HELPERS ---
+    function isSignedIn() { return request.auth != null; }
+    function getUserData(uid) { return get(/databases/$(database)/documents/users/$(uid)).data; }
+    function hasRole(uid, roles) { return getUserData(uid).role in roles; }
+    function isAdmin(uid) { return getUserData(uid).role == 'SUPER_ADMIN'; }
+    function isValidId(id) { return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); }
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+
+    // --- USERS ---
+    match /users/{userId} {
+      function isValidUser(data) {
+        return data.keys().hasAll(['employeeId', 'name', 'role']) &&
+               data.employeeId is string && data.employeeId.size() <= 50 &&
+               data.name is string && data.name.size() <= 100 &&
+               data.role is string && data.role.size() <= 20;
+      }
+
+      allow get: if isSignedIn() && (request.auth.uid == userId || isAdmin(request.auth.uid) || hasRole(request.auth.uid, ['HOD', 'IN_CHARGE', 'ENGINEER', 'OFFICER']));
+      allow list: if isSignedIn() && (isAdmin(request.auth.uid) || hasRole(request.auth.uid, ['HOD', 'IN_CHARGE', 'ENGINEER', 'OFFICER']));
+      
+      allow create: if isSignedIn() && isAdmin(request.auth.uid) && isValidUser(incoming());
+      
+      allow update: if isSignedIn() && (
+        isAdmin(request.auth.uid) || 
+        (request.auth.uid == userId && incoming().diff(existing()).affectedKeys().hasOnly(['avatar', 'theme', 'customBackground', 'phone', 'email', 'status']))
+      ) && isValidUser(incoming());
+      
+      allow delete: if false; // Users are never deleted, just deactivated
+    }
+
+    // --- TASKS ---
+    match /tasks/{taskId} {
+      function isValidTask(data) {
+        return data.keys().hasAll(['title', 'createdBy', 'status', 'createdAt']) &&
+               data.title is string && data.title.size() <= 200 &&
+               data.createdBy is string && data.createdBy.size() <= 50 &&
+               data.status is string && data.status.size() <= 20 &&
+               data.createdAt is string;
+      }
+
+      function isAssignedToTask(uid) {
+        let user = getUserData(uid);
+        return existing().assignedTo == user.employeeId || 
+               existing().assignedTo == user.id ||
+               (existing().assignedTechnicians.size() > 0 && existing().assignedTechnicians[0].employeeId == user.employeeId);
+      }
+
+      allow get: if isSignedIn();
+      allow list: if isSignedIn(); // Basic listing allowed for all authenticated users to see tasks relevant to them
+      
+      allow create: if isSignedIn() && hasRole(request.auth.uid, ['SUPER_ADMIN', 'HOD', 'IN_CHARGE', 'ENGINEER', 'OFFICER']) && isValidTask(incoming());
+      
+      allow update: if isSignedIn() && (
+        isAdmin(request.auth.uid) ||
+        (hasRole(request.auth.uid, ['HOD', 'IN_CHARGE', 'ENGINEER', 'OFFICER']) && (incoming().createdBy == request.auth.uid || existing().createdBy == getUserData(request.auth.uid).employeeId)) ||
+        (isAssignedToTask(request.auth.uid) && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'progress', 'startedAt', 'completedAt', 'logs', 'remarks']))
+      ) && isValidTask(incoming());
+    }
+
+    // --- ATTENDANCE ---
+    match /attendance/{attendanceId} {
+      allow read: if isSignedIn() && (isAdmin(request.auth.uid) || hasRole(request.auth.uid, ['HOD', 'IN_CHARGE', 'ENGINEER', 'OFFICER']));
+      allow write: if isSignedIn() && (isAdmin(request.auth.uid) || hasRole(request.auth.uid, ['HOD', 'IN_CHARGE', 'ENGINEER', 'OFFICER', 'TECHNICIAN']));
+    }
+
+    // --- NOTIFICATIONS ---
+    match /notifications/{notifId} {
+      allow read, update: if isSignedIn() && (resource.data.userId == request.auth.uid || resource.data.userId == getUserData(request.auth.uid).employeeId);
+      allow create: if isSignedIn();
+    }
+  }
+}

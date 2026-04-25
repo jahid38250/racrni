@@ -1,0 +1,108 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile and status information",
+      "type": "object",
+      "properties": {
+        "employeeId": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string", "enum": ["SUPER_ADMIN", "HOD", "IN_CHARGE", "MODEL_MANAGER", "ENGINEER", "OFFICER", "TECHNICIAN"] },
+        "department": { "type": "string" },
+        "avatar": { "type": "string" },
+        "supervisorId": { "type": "string" },
+        "supervisor_ids": { "type": "array", "items": { "type": "string" } },
+        "assignedEngineers": { "type": "array", "items": { "type": "string" } },
+        "phone": { "type": "string" },
+        "designation": { "type": "string" },
+        "email": { "type": "string" },
+        "theme": { "type": "string" },
+        "customBackground": { "type": "string" },
+        "status": { "type": "string", "enum": ["FREE", "WORKING", "ON_LEAVE", "SHORT_LEAVE", "SHIFT_OFF"] },
+        "total_point": { "type": "number" },
+        "completedTask": { "type": "number" }
+      },
+      "required": ["employeeId", "name", "role"]
+    },
+    "Task": {
+      "title": "Task",
+      "description": "A work task managed by officers and technicians",
+      "type": "object",
+      "properties": {
+        "taskId": { "type": "string" },
+        "title": { "type": "string" },
+        "model": { "type": "string" },
+        "details": { "type": "string" },
+        "urgency": { "type": "string", "enum": ["REGULAR", "URGENT", "MOST_URGENT"] },
+        "createdBy": { "type": "string" },
+        "assignedBy": { "type": "string" },
+        "assignedTo": { "type": "string" },
+        "workType": { "type": "string", "enum": ["SINGLE", "TEAM"] },
+        "status": { "type": "string", "enum": ["PENDING", "RUNNING", "COMPLETED", "DELAYED", "HOLD", "REQUESTED", "REJECTED"] },
+        "progress": { "type": "number" },
+        "points": { "type": "number" },
+        "quality": { "type": "number" },
+        "deadline": { "type": "string" },
+        "engineer_deadline": { "type": "string" },
+        "remarks": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "startedAt": { "type": "string" },
+        "completedAt": { "type": "string" },
+        "requestStatus": { "type": "string", "enum": ["PENDING", "APPROVED", "REJECTED", "RECOMMENDED"] },
+        "requestRemarks": { "type": "string" },
+        "approvedBy": { "type": "string" },
+        "customStartTime": { "type": "string" },
+        "estimatedDuration": { "type": "string" },
+        "actualCompletionTime": { "type": "string" },
+        "taskTakenTime": { "type": "string" },
+        "remainingTime": { "type": "string" },
+        "overTime": { "type": "string" },
+        "totalTeamProgress": { "type": "number" },
+        "pointAdded": { "type": "boolean" }
+      },
+      "required": ["title", "createdBy", "status", "createdAt"]
+    },
+    "Attendance": {
+      "title": "Attendance",
+      "description": "Technician daily attendance records",
+      "type": "object",
+      "properties": {
+        "technicianId": { "type": "string" },
+        "status": { "type": "string" },
+        "date": { "type": "string" }
+      }
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "System notifications for users",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "senderId": { "type": "string" },
+        "taskId": { "type": "string" },
+        "type": { "type": "string" },
+        "message": { "type": "string" },
+        "read": { "type": "boolean" },
+        "timestamp": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "users": {
+      "schema": "User",
+      "description": "List of app users"
+    },
+    "tasks": {
+      "schema": "Task",
+      "description": "List of work tasks"
+    },
+    "attendance": {
+      "schema": "Attendance",
+      "description": "Daily attendance records"
+    },
+    "notifications": {
+      "schema": "Notification",
+      "description": "User notifications"
+    }
+  }
+}
